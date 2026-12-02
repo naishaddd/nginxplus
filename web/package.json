@@ -18,7 +18,7 @@
     "@codemirror/autocomplete": "6.18.4",
     "@codemirror/lint": "6.8.4",
     "@codemirror/theme-one-dark": "6.1.2",
-    "@codemirror/legacy-modes": "6.4.2",
+    "@codemirror/legacy-modes": "6.5.5",
     "@dagrejs/dagre": "1.1.4"
   }
 }
